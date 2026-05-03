@@ -1,0 +1,1170 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Introducción a RxJava. Aplicaciones en entornos Swing y Android">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/es-rxjava-mai-2016/anexos.html">
+      
+      
+        <link rel="prev" href="rxjava-en-el-entorno-android.html">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>10. Anexos - Introducción a RxJava. Aplicaciones en entornos Swing y Android</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Introducción a RxJava. Aplicaciones en entornos Swing y Android";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#10-anexos" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Introducción a RxJava. Aplicaciones en entornos Swing y Android" class="md-header__button md-logo" aria-label="Introducción a RxJava. Aplicaciones en entornos Swing y Android" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Introducción a RxJava. Aplicaciones en entornos Swing y Android
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              10. Anexos
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Cambiar a modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Cambiar a modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/es-rxjava-mai-2016" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Introducción a RxJava. Aplicaciones en entornos Swing y Android" class="md-nav__button md-logo" aria-label="Introducción a RxJava. Aplicaciones en entornos Swing y Android" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Introducción a RxJava. Aplicaciones en entornos Swing y Android
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/es-rxjava-mai-2016" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bienvenidos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="introduccion.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Introducción
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="un-ejemplo-introductorio.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Un ejemplo introductorio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="firmas-de-clases-y-metodos-genericos.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Firmas de clases y métodos genéricos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="expresiones-lambda-de-java-8.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Expresiones lambda de Java 8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="el-tipo-streamt-en-java-8.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. El tipo Stream<T> en Java 8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="las-interfaces-funcionales-de-la-biblioteca-rxjava.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Las interfaces funcionales de la biblioteca RxJava
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="la-biblioteca-rxjava.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. La biblioteca RxJava
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="rxjava-en-el-entorno-swing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. RxJava en el entorno Swing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="rxjava-en-el-entorno-android.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. RxJava en el entorno Android
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Anexos
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="anexos.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Anexos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#101-instalacion-de-un-jdk" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.1. Instalación de un JDK
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#102-instalacion-del-android-sdk-manager" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.2. Instalación del Android SDK Manager
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#103-instalacion-del-gestor-del-emulador-genymotion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.3. Instalación del gestor del emulador Genymotion
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#104-instalacion-del-ide-intellij-idea-community-edition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.4. Instalación del IDE IntelliJ IDEA Community Edition
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#105-uso-de-los-ejemplos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.5. Uso de los ejemplos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#106-gestion-de-json-en-java" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.6. Gestión de JSON en Java
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p><a id="refheading104222374082361"></a></p>
+<h1 id="10-anexos">10. <span style="color: #365f91">Anexos</span></h1>
+<p><span style="color: #000000"><a id="refheading18054265679331"></a>Aquí explicamos cómo instalar las herramientas utilizadas en este documento en equipos con Windows 7 a 10. Los lectores deben adaptar estas instrucciones a su propio entorno.</span></p>
+<p><a id="refheading104224374082361"></a></p>
+<h2 id="101-instalacion-de-un-jdk">10.1. <span style="color: #4f81bd">Instalación de un JDK</span></h2>
+<p><a id="refheading1633352067866943"></a>El JDK más reciente se puede encontrar en la URL [<a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html"><u><span style="color: #0563c1">http://www.oracle.com/technetwork/java/javase/downloads/index.html</span></u></a>] (abril de 2016). En adelante, nos referiremos a la carpeta de instalación del JDK como &lt;jdk-install&gt;.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002430000019EB3E42FAD.png" width="405" height="290" style="display:inline-block; margin:4px;width:10.719cm;height:7.664cm;" class="odt-zoomable" data-zoom-src="images/10000000000002430000019EB3E42FAD.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p><a id="refheading50088265479848"></a></p>
+<h2 id="102-instalacion-del-android-sdk-manager">10.2. <span style="color: #4f81bd">Instalación del Android SDK Manager</span></h2>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000014F00000080F2CEF0B6.png" width="234" height="90" style="display:inline-block; margin:4px;width:6.2cm;height:2.369cm;" class="odt-zoomable" data-zoom-src="images/100000000000014F00000080F2CEF0B6.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>Consulte [1] para saber por qué necesitamos el SDK de Android;
+  </li>
+</ul>
+
+<p>El Administrador del SDK de Android se encuentra en [<a href="https://developer.android.com/studio/index.html#downloads"><u><span style="color: #0563c1">https://developer.android.com/studio/index.html#downloads</span></u></a>] (mayo de 2016).</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001880000011D725BDAAD.png" width="274" height="199" style="display:inline-block; margin:4px;width:7.26cm;height:5.278cm;" class="odt-zoomable" data-zoom-src="images/10000000000001880000011D725BDAAD.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p>Instala el SDK Manager. Nos referiremos a su directorio de instalación como &lt;sdk-manager-install&gt; (<a id="sdk-manager-install"></a> ). Ábrelo.</p>
+<p><span style="color: #000000">El proyecto se ha configurado para (véase la sección</span><a href="#refheading667071561570101"><u><span style="color: #0563c1"> 9.3.2</span></u></a><span style="color: #000000">):</span></p>
+<ul>
+  <li><span style="color: #000000">SDK API 23 [2];</span>
+  </li>
+  <li><span style="color: #000000">Herramientas de compilación del SDK 23.0.3 [3];</span>
+  </li>
+  <li><span style="color: #000000">la herramienta SDK 25.1.3 [4]</span>
+  </li>
+</ul>
+
+<p>Asegúrate de haber descargado estos componentes.</p>
+<p><a id="refheading138135495672820"></a></p>
+<h2 id="103-instalacion-del-gestor-del-emulador-genymotion">10.3. <span style="color: #4f81bd">Instalación del gestor del emulador Genymotion</span></h2>
+<p>Los emuladores que se incluyen con el SDK de Android son lentos, lo que desalienta su uso. La empresa [<a href="http://www.genymotion.com/features/"><u><span style="color: #0563c1">Genymotion</span></u></a>] ofrece un emulador de alto rendimiento. Está disponible en la URL [<a href="https://cloud.genymotion.com/page/launchpad/download/"><u><span style="color: #0563c1">https://cloud.genymotion.com/page/launchpad/download/</span></u></a>] (mayo de 2016).</p>
+<p>Tendrás que registrarte para obtener una versión para uso personal. Descarga el producto [Genymotion] con la máquina virtual VirtualBox:</p>
+<p><img src="images/10000000000001BF0000013FB3663995.png" width="313" height="223" style="width:8.28cm;height:5.909cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001BF0000013FB3663995.png" /></p>
+<p>A partir de ahora nos referiremos a la carpeta de instalación de [Genymotion] como &lt;genymotion-install&gt;. Inicie [Genymotion]. A continuación, descargue una imagen para una tableta:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001B500000104CE528C5B.png" width="306" height="182" style="display:inline-block; margin:4px;width:8.089cm;height:4.814cm;" class="odt-zoomable" data-zoom-src="images/10000000000001B500000104CE528C5B.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>en [1], añade el terminal virtual descrito en [2];
+  </li>
+</ul>
+<p><a id="refheading138132495672820"></a></p>
+<h2 id="104-instalacion-del-ide-intellij-idea-community-edition">10.4. <span style="color: #4f81bd">Instalación del IDE IntelliJ IDEA Community Edition</span></h2>
+<p>El IDE [IntelliJ IDEA Community Edition] está disponible en [<a href="https://www.jetbrains.com/idea/#chooseYourEdition"><u><span style="color: #0563c1">https://www.jetbrains.com/idea/#chooseYourEdition</span></u></a>]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000391000002B32F9A7070.png" width="365" height="276" style="display:inline-block; margin:4px;width:9.661cm;height:7.311cm;" class="odt-zoomable" data-zoom-src="images/1000000000000391000002B32F9A7070.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p>Instala el IDE y, a continuación, ejecútalo.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001FC000001E03B04FCD3.png" width="305" height="288" style="display:inline-block; margin:4px;width:8.059cm;height:7.615cm;" class="odt-zoomable" data-zoom-src="images/10000000000001FC000001E03B04FCD3.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001F2000002719D7851B8.png" width="299" height="375" style="display:inline-block; margin:4px;width:7.9cm;height:9.915cm;" class="odt-zoomable" data-zoom-src="images/10000000000001F2000002719D7851B8.png" /></td></tr></table>
+
+<ul>
+  <li>En [1-2], configura los complementos;
+  </li>
+  <li>En [3-4], añade el complemento [Genymotion] al IDE;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001E6000001DE88CB8126.png" width="291" height="287" style="display:inline-block; margin:4px;width:7.71cm;height:7.583cm;" class="odt-zoomable" data-zoom-src="images/10000000000001E6000001DE88CB8126.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>En [6-7], configura el IDE;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000D7000001157B6D9797.png" width="150" height="194" style="display:inline-block; margin:4px;width:3.979cm;height:5.126cm;" class="odt-zoomable" data-zoom-src="images/10000000000000D7000001157B6D9797.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000013600000071D579D241.png" width="217" height="79" style="display:inline-block; margin:4px;width:5.74cm;height:2.092cm;" class="odt-zoomable" data-zoom-src="images/100000000000013600000071D579D241.png" /></td></tr></table>
+
+<ul>
+  <li>En [8-9], especifique la carpeta de instalación del gestor del emulador [Genymotion];
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000013D000000CACE5205EE.png" width="222" height="141" style="display:inline-block; margin:4px;width:5.87cm;height:3.741cm;" class="odt-zoomable" data-zoom-src="images/100000000000013D000000CACE5205EE.png" /></td></tr></table>
+
+<ul>
+  <li>En [12-13], configura el tipo de proyecto predeterminado;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000115000000AD92A77510.png" width="194" height="121" style="display:inline-block; margin:4px;width:5.129cm;height:3.203cm;" class="odt-zoomable" data-zoom-src="images/1000000000000115000000AD92A77510.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000D20000008BA89FEB70.png" width="147" height="97" style="display:inline-block; margin:4px;width:3.889cm;height:2.574cm;" class="odt-zoomable" data-zoom-src="images/10000000000000D20000008BA89FEB70.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000238000001303324756B.png" width="398" height="213" style="display:inline-block; margin:4px;width:10.52cm;height:5.63cm;" class="odt-zoomable" data-zoom-src="images/1000000000000238000001303324756B.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>en [14-16], configura el JDK;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000A3000000939C182A43.png" width="114" height="103" style="display:inline-block; margin:4px;width:3.02cm;height:2.723cm;" class="odt-zoomable" data-zoom-src="images/10000000000000A3000000939C182A43.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000D80000009CA397EF1D.png" width="151" height="109" style="display:inline-block; margin:4px;width:4.001cm;height:2.889cm;" class="odt-zoomable" data-zoom-src="images/10000000000000D80000009CA397EF1D.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003250000010B8DED9BA4.png" width="483" height="160" style="display:inline-block; margin:4px;width:12.779cm;height:4.239cm;" class="odt-zoomable" data-zoom-src="images/10000000000003250000010B8DED9BA4.png" /></td></tr></table>
+
+<ul>
+  <li>En [17-20], configura el SDK de Android;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000021E000000D404F7251D.png" width="325" height="127" style="display:inline-block; margin:4px;width:8.601cm;height:3.364cm;" class="odt-zoomable" data-zoom-src="images/100000000000021E000000D404F7251D.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>En [21-22], especifique el JDK predeterminado para los proyectos;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000144000000A47565E0A8.png" width="227" height="115" style="display:inline-block; margin:4px;width:6.001cm;height:3.037cm;" class="odt-zoomable" data-zoom-src="images/1000000000000144000000A47565E0A8.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000023B000001641C97E681.png" width="390" height="243" style="display:inline-block; margin:4px;width:10.312cm;height:6.429cm;" class="odt-zoomable" data-zoom-src="images/100000000000023B000001641C97E681.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000D30000006E513644D6.png" width="148" height="77" style="display:inline-block; margin:4px;width:3.911cm;height:2.039cm;" class="odt-zoomable" data-zoom-src="images/10000000000000D30000006E513644D6.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>En [23-27], desactive el corrector ortográfico, que está configurado en inglés de forma predeterminada;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000010E000000B2B47FDFFA.png" width="189" height="125" style="display:inline-block; margin:4px;width:5.001cm;height:3.297cm;" class="odt-zoomable" data-zoom-src="images/100000000000010E000000B2B47FDFFA.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000028B0000023C86DF729B.png" width="413" height="363" style="display:inline-block; margin:4px;width:10.938cm;height:9.611cm;" class="odt-zoomable" data-zoom-src="images/100000000000028B0000023C86DF729B.png" /></td></tr></table>
+
+<ul>
+  <li>En [28-32], elige el tipo de atajos de teclado que desees. Puedes mantener la configuración predeterminada de IntelliJ o elegir los de otro IDE al que estés más acostumbrado;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000030D000001C8EA507DA5.png" width="547" height="319" style="display:inline-block; margin:4px;width:14.46cm;height:8.444cm;" class="odt-zoomable" data-zoom-src="images/100000000000030D000001C8EA507DA5.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>En [33-35], configura el IDE para múltiples proyectos. Puede gestionar varios proyectos en la misma ventana o en ventanas diferentes;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002DF00000205A102A850.png" width="514" height="362" style="display:inline-block; margin:4px;width:13.61cm;height:9.573cm;" class="odt-zoomable" data-zoom-src="images/10000000000002DF00000205A102A850.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>En [36-37], habilite la numeración de líneas de forma predeterminada. Esto le permitirá encontrar rápidamente la línea que ha provocado una excepción;
+  </li>
+</ul>
+<p><a id="refheading138137495672820"></a></p>
+<h2 id="105-uso-de-los-ejemplos">10.5. <span style="color: #4f81bd">Uso de los ejemplos</span></h2>
+<p><a id="refheading90386104415204"></a>Los proyectos de IntelliJ IDEA para los ejemplos están disponibles |AQUÍ|. En la sección<a href="#refheading104078374082361"><u><span style="color: #0563c1"> 1.3</span></u></a> se explica cómo abrirlos.</p>
+<p><a id="json"></a>
+<a id="refheading191922103626402"></a></p>
+<h2 id="106-gestion-de-json-en-java">10.6. <span style="color: #4f81bd">Gestión de JSON en Java</span></h2>
+<p>De forma transparente para el desarrollador, el marco [Spring MVC] utiliza la biblioteca JSON [Jackson]. Para ilustrar qué es JSON (JavaScript Object Notation), presentamos aquí un programa que serializa objetos en JSON y hace lo contrario deserializando las cadenas JSON generadas para recrear los objetos originales.</p>
+<p>La biblioteca «Jackson» permite construir:</p>
+<ul>
+  <li>la cadena JSON de un objeto: <i>new ObjectMapper().writeValueAsString(object)</i>;
+  </li>
+  <li>un objeto a partir de una cadena JSON: <i>new ObjectMapper().readValue(jsonString, Object.class)</i>.
+  </li>
+</ul>
+
+<p>Ambos métodos pueden lanzar una <em>IOException</em>. A continuación se muestra un ejemplo.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000010200000164F2BA886D.png" width="181" height="249" style="display:inline-block; margin:4px;width:4.78cm;height:6.595cm;" class="odt-zoomable" data-zoom-src="images/100000000000010200000164F2BA886D.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p>El proyecto anterior es un proyecto Maven con el siguiente archivo [pom.xml];</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;?</span><span style="color:#3f7f7f">xml</span> <span style="color:#7f007f">version</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;1.0&quot;</span> <span style="color:#7f007f">encoding</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;UTF-8&quot;</span><span style="color:#008080">?&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">project</span> <span style="color:#7f007f">xmlns</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;http://maven.apache.org/POM/4.0.0&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#7f007f">xmlns:xsi</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;http://www.w3.org/2001/XMLSchema-instance&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#7f007f">xsi:schemaLocation</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd&quot;</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">modelVersion</span><span style="color:#008080">&gt;</span><span style="color:#000000">4.0.0</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">modelVersion</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span><span style="color:#000000">istia.st</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span><span style="color:#000000">json</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span><span style="color:#000000">1.0-SNAPSHOT</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">dependencies</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">dependency</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span><span style="color:#000000">com.fasterxml.jackson.core</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span><span style="color:#000000">jackson-databind</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span><span style="color:#000000">2.3.3</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">dependency</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">dependencies</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">project</span><span style="color:#008080">&gt;</span></span></span>
+</code></pre></div>
+
+<ul>
+  <li>líneas 12-16: la dependencia que incluye la biblioteca «Jackson»;
+  </li>
+</ul>
+
+<p>La clase [Person] es la siguiente:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> istia.st.json;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Personne {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// data</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> String nom;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> String prenom;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> age;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// manufacturers</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Personne() {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Personne(String nom, String prénom, </span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> âge) {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="font-weight:bold;color:#7f0055">this</span><span style="color:#000000">.nom = nom;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="font-weight:bold;color:#7f0055">this</span><span style="color:#000000">.prenom = prénom;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="font-weight:bold;color:#7f0055">this</span><span style="color:#000000">.age = âge;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// signature</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String toString() {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> String.format(</span><span style="color:#2a00ff">&quot;Personne[%s, %s, %d]&quot;</span><span style="color:#000000">, nom, prenom, age);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// getters and setters</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
+</code></pre></div>
+
+<p>La clase [Main] es la siguiente:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> istia.st.json;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> com.fasterxml.jackson.databind.ObjectMapper;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> java.io.IOException;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> java.util.HashMap;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> java.util.Map;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Main {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// the serialization / deserialization tool</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">static</span><span style="color:#000000"> ObjectMapper mapper = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> ObjectMapper();</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">static</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> main(String[] args) </span><span style="font-weight:bold;color:#7f0055">throws</span><span style="color:#000000"> IOException {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// creation of a person</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Personne paul = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Personne(</span><span style="color:#2a00ff">&quot;Denis&quot;</span><span style="color:#000000">, </span><span style="color:#2a00ff">&quot;Paul&quot;</span><span style="color:#000000">, 40);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// json display</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    String json = mapper.writeValueAsString(paul);</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;Json=&quot;</span><span style="color:#000000"> + json);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// person instantiation from Json</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Personne p = mapper.readValue(json, Personne.</span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// person display</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;Personne=&quot;</span><span style="color:#000000"> + p);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// a picture</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Personne virginie = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Personne(</span><span style="color:#2a00ff">&quot;Radot&quot;</span><span style="color:#000000">, </span><span style="color:#2a00ff">&quot;Virginie&quot;</span><span style="color:#000000">, 20);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Personne[] personnes = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Personne[]{paul, virginie};</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// json display</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    json = mapper.writeValueAsString(personnes);</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;Json personnes=&quot;</span><span style="color:#000000"> + json);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// dictionary</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Map&lt;String, Personne&gt; hpersonnes = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> HashMap&lt;String, Personne&gt;();</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    hpersonnes.put(</span><span style="color:#2a00ff">&quot;1&quot;</span><span style="color:#000000">, paul);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    hpersonnes.put(</span><span style="color:#2a00ff">&quot;2&quot;</span><span style="color:#000000">, virginie);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// json display</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    json = mapper.writeValueAsString(hpersonnes);</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;Json hpersonnes=&quot;</span><span style="color:#000000"> + json);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
+</code></pre></div>
+
+<p>Al ejecutar esta clase se obtiene el siguiente resultado en pantalla:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
+<span class="normal"><a href="#__codelineno-0-2">2</a></span>
+<span class="normal"><a href="#__codelineno-0-3">3</a></span>
+<span class="normal"><a href="#__codelineno-0-4">4</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a>Json={&quot;nom&quot;:&quot;Denis&quot;,&quot;prenom&quot;:&quot;Paul&quot;,&quot;age&quot;:40}
+<a id="__codelineno-0-2" name="__codelineno-0-2"></a>Personne=Personne[Denis, Paul, 40]
+<a id="__codelineno-0-3" name="__codelineno-0-3"></a>Json personnes=[{&quot;nom&quot;:&quot;Denis&quot;,&quot;prenom&quot;:&quot;Paul&quot;,&quot;age&quot;:40},{&quot;nom&quot;:&quot;Radot&quot;,&quot;prenom&quot;:&quot;Virginie&quot;,&quot;age&quot;:20}]
+<a id="__codelineno-0-4" name="__codelineno-0-4"></a>Json hpersonnes={&quot;2&quot;:{&quot;nom&quot;:&quot;Radot&quot;,&quot;prenom&quot;:&quot;Virginie&quot;,&quot;age&quot;:20},&quot;1&quot;:{&quot;nom&quot;:&quot;Denis&quot;,&quot;prenom&quot;:&quot;Paul&quot;,&quot;age&quot;:40}}
+</code></pre></div></td></tr></table></div>
+<p>Puntos clave del ejemplo:</p>
+<ul>
+  <li>el objeto [ObjectMapper] necesario para las transformaciones JSON/Object: línea 11;
+  </li>
+  <li>la transformación [Person] --&gt; JSON: línea 17;
+  </li>
+  <li>la transformación de JSON a [Person]: línea 20;
+  </li>
+  <li>la [IOException] lanzada por ambos métodos: línea 13.
+  </li>
+</ul>
+
+<p><strong>Índice</strong></p>
+<p><u><strong>1. Introducción    5</strong></u></p>
+<p><a href="#refheading1051242082896917"><u><span style="color: #0563c1">1.1</span></u></a> <strong>Antecedentes    5</strong></p>
+<p><a href="#refheading251519391218965"><u><span style="color: #0563c1">1.2</span></u></a> <strong>Herramientas utilizadas    6</strong></p>
+<p><a href="#refheading104078374082361"><u><span style="color: #0563c1">1.</span></u></a><strong>3 Los códigos de ejemplo    6</strong></p>
+<p><u><strong>2Un ejemplo de introducción    9</strong></u></p>
+<p><a href="#refheading104080374082361"><u><span style="color: #0563c1">2.1</span></u></a> <strong>La arquitectura de la aplicación de ejemplo    9</strong></p>
+<p><a href="#refheading104082374082361"><u><span style="color: #0563c1">2.2</span></u></a> <strong>El ejecutable    9</strong></p>
+<p><a href="#refheading31250117925167"><u><span style="color: #0563c1">2.3</span></u></a> <strong>La interfaz síncrona    11</strong></p>
+<p><a href="#refheading36591510222748"><u><span style="color: #0563c1">2.4</span></u></a> <strong>La llamada síncrona    12</strong></p>
+<p><a href="#refheading104084374082361"><u><span style="color: #0563c1">2.5</span></u></a> <strong>Pruebas de llamadas síncronas    13</strong></p>
+<p><a href="#refheading104086374082361"><u><span style="color: #0563c1">2.6</span></u></a> <strong>La interfaz asíncrona y su implementación    14</strong></p>
+<p><a href="#refheading36611510222748"><u><span style="color: #0563c1">2.7</span></u></a> <strong>La llamada asíncrona    16</strong></p>
+<p><a href="#refheading194761002124660"><u><span style="color: #0563c1">2.8</span></u></a> <strong>Pruebas de llamadas asíncronas    19</strong></p>
+<p><a href="#refheading375671026374387"><u><span style="color: #0563c1">2.8.</span></u></a>1 con el programador [Schedulers.io]    20</p>
+<p><a href="#refheading375691026374387"><u><span style="color: #0563c1">2.8.</span></u></a>2 con el programador [Schedulers.computation]    20</p>
+<p><a href="#refheading375711026374387"><u><span style="color: #0563c1">2.8.</span></u></a>3 con el programador [Schedulers.newThread]    21</p>
+<p><a href="#refheading375731026374387"><u><span style="color: #0563c1">2.8.</span></u></a>4 con los programadores [Schedulers.trampoline, Schedulers.immediate]    22</p>
+<p><a href="#refheading104088374082361"><u><span style="color: #0563c1">2.9</span></u></a> <strong>Casos extremos    22</strong></p>
+<p><a href="#refheading104090374082361"><u><span style="color: #0563c1">2.10</span></u></a> <strong>Conclusión    24</strong></p>
+<p><u><strong>3Firmas de clases y métodos genéricos    27</strong></u></p>
+<p><u><strong>4Expresiones lambda de Java 8    32</strong></u></p>
+<p><a href="#refheading104092374082361"><u><span style="color: #0563c1">4.</span></u></a><strong>1 Ejemplo-01: Interfaces funcionales y lambdas    32</strong></p>
+<p><a href="#refheading84562127124322"><u><span style="color: #0563c1">4.</span></u></a><strong>2 Ejemplo-02: la interfaz funcional Predicate&lt;T&gt;    34</strong></p>
+<p><a href="#refheading85472127124322"><u><span style="color: #0563c1">4.</span></u></a><strong>3 Ejemplo-03: la interfaz funcional Function&lt;T,R&gt;    37</strong></p>
+<p><a href="#refheading80382127124322"><u><span style="color: #0563c1">4.</span></u></a><strong>4 Ejemplo-04: la interfaz funcional Consumer&lt;T&gt;    38</strong></p>
+<p><a href="#refheading104094374082361"><u><span style="color: #0563c1">4.</span></u></a><strong>5 Ejemplo-05: la interfaz funcional BiConsumer&lt;T,U&gt;    40</strong></p>
+<p><a href="#refheading104096374082361"><u><span style="color: #0563c1">4.</span></u></a><strong>6 Ejemplo-06: la interfaz funcional BiFunction&lt;T,U,R&gt;    41</strong></p>
+<p><a href="#refheading104098374082361"><u><span style="color: #0563c1">4.</span></u></a><strong>7 Ejemplo-07: la interfaz funcional Supplier&lt;T&gt;    43</strong></p>
+<p><u><strong>5El tipo Stream&lt;T&gt; en Java 8    45</strong></u></p>
+<p><a href="#refheading104100374082361"><u><span style="color: #0563c1">5.</span></u></a><strong>1 Ejemplo-01: la clase Stream    45</strong></p>
+<p><a href="#refheading104102374082361"><u><span style="color: #0563c1">5.</span></u></a><strong>2 Ejemplo 02: procesamiento paralelo de elementos de Stream    47</strong></p>
+<p><a href="#refheading129501128277407"><u><span style="color: #0563c1">5.</span></u></a><strong>3 Ejemplo 3: Procesamiento paralelo de elementos de un flujo    48</strong></p>
+<p><a href="#refheading249741002124660"><u><span style="color: #0563c1">5.</span></u></a><strong>4 Ejemplo 04: filtrado de un flujo    50</strong></p>
+<p><a href="#refheading137031128277407"><u><span style="color: #0563c1">5.</span></u></a><strong>5 Ejemplo-05: Creación de un Stream&lt;T2&gt; a partir de un Stream&lt;T1&gt;    52</strong></p>
+<p><a href="#refheading104104374082361"><u><span style="color: #0563c1">5.</span></u></a><strong>6 Ejemplo-06: Otros métodos de la clase Stream&lt;T&gt;    53</strong></p>
+<p><a href="#refheading104106374082361"><u><span style="color: #0563c1">5.6.1</span></u></a> [findFirst]    54</p>
+<p><a href="#refheading104108374082361"><u><span style="color: #0563c1">5.6.2</span></u></a> [findAny]    55</p>
+<p><a href="#refheading132631128277407"><u><span style="color: #0563c1">5.6.3</span></u></a> [skip]    56</p>
+<p><a href="#refheading104110374082361"><u><span style="color: #0563c1">5.6.4</span></u></a> [limit]    58</p>
+<p><a href="#refheading104112374082361"><u><span style="color: #0563c1">5.6.5</span></u></a>[recuento]    59</p>
+<p><a href="#refheading129531128277407"><u><span style="color: #0563c1">5.6.6</span></u></a>[máx, mín]    60</p>
+<p><a href="#refheading104114374082361"><u><span style="color: #0563c1">5.6.7</span></u></a>[reducir]    63</p>
+<p><a href="#refheading104116374082361"><u><span style="color: #0563c1">5.6.8</span></u></a>[ordenado]    63</p>
+<p><a href="#refheading104118374082361"><u><span style="color: #0563c1">5.6.9</span></u></a>[anyMatch, noneMatch, allMatch]    65</p>
+<p><a href="#refheading104120374082361"><u><span style="color: #0563c1">5.6.10</span></u></a>[collect(Collectors.groupingBy)]    65</p>
+<p><a href="#refheading104122374082361"><u><span style="color: #0563c1">5.6.11</span></u></a>[distinct]    67</p>
+<p><a href="#refheading249811002124660"><u><span style="color: #0563c1">5.6.12</span></u></a>[flatMap]    68</p>
+<p><a href="#refheading104124374082361"><u><span style="color: #0563c1">5.6.</span></u></a>13 Métodos primitivos de la secuencia numérica    71</p>
+<p><u><strong>6Interfaces funcionales en la biblioteca RxJava    72</strong></u></p>
+<p><a href="#refheading174751349222571"><u><span style="color: #0563c1">6.</span></u></a><strong>1 Ejemplo-01: La interfaz funcional [Action0]    72</strong></p>
+<p><a href="#refheading174701349222571"><u><span style="color: #0563c1">6.</span></u></a><strong>2 Ejemplos 02 y 03: La interfaz funcional [Actioni]    73</strong></p>
+<p><a href="#refheading104126374082361"><u><span style="color: #0563c1">6.</span></u></a><strong>3 Ejemplos 04 y 05: La interfaz funcional [Funci]    74</strong></p>
+<p><u><strong>7La biblioteca RxJava    77</strong></u></p>
+<p><a href="#refheading6049528728908"><u><span style="color: #0563c1">7.1</span></u></a> <strong>Creación y suscripción a observables    77</strong></p>
+<p><a href="#refheading104128374082361"><u><span style="color: #0563c1">7.1.</span></u></a>1 Ejemplo-01: El método [Observable.from]    77</p>
+<p><a href="#refheading177351349222571"><u><span style="color: #0563c1">7.1.</span></u></a>2 Ejemplo-03: La clase Observer    82</p>
+<p><a href="#refheading201711002124660"><u><span style="color: #0563c1">7.1.</span></u></a>3 Ejemplo-04: El método [Observable.create]    84</p>
+<p><a href="#refheading104130374082361"><u><span style="color: #0563c1">7.1.</span></u></a>4 Ejemplo-05: Refactorización del [Ejemplo-04]    86</p>
+<p><a href="#refheading6049728728908"><u><span style="color: #0563c1">7.2</span></u></a> <strong>Hilo de ejecución, hilo de observación    88</strong></p>
+<p><a href="#refheading104132374082361"><u><span style="color: #0563c1">7.2.</span></u></a>1 Ejemplo-06: Observable y Observer en un hilo distinto de [main]    88</p>
+<p><a href="#refheading104134374082361"><u><span style="color: #0563c1">7.2.</span></u></a>2 Ejemplo 07: Observable y observador en dos subprocesos diferentes    90</p>
+<p><a href="#refheading6049928728908"><u><span style="color: #0563c1">7.3</span></u></a> <strong>Observables predefinidos    92</strong></p>
+<p><a href="#refheading2084771760159442"><u><span style="color: #0563c1">7.3.</span></u></a>1 Ejemplo-08: El método [Observable.range]     92</p>
+<p><a href="#refheading104136374082361"><u><span style="color: #0563c1">7.3.</span></u></a>2 Ejemplo-09: Los métodos Observable.[interval, take, doNext]     96</p>
+<p><a href="#refheading104138374082361"><u><span style="color: #0563c1">7.3.</span></u></a>3 Ejemplos 10/12: los métodos Observable.[error, empty, never]    98</p>
+<p><a href="#refheading6050128728908"><u><span style="color: #0563c1">7.4</span></u></a> <strong>Multiprocesamiento    102</strong></p>
+<p><a href="#refheading104140374082361"><u><span style="color: #0563c1">7.4.</span></u></a>1 Ejemplo 13: Hilo de acción, hilo de observación    103</p>
+<p><a href="#refheading6050328728908"><u><span style="color: #0563c1">7.</span></u></a><strong>5 Combinaciones de múltiples observables    106</strong></p>
+<p><a href="#refheading104142374082361"><u><span style="color: #0563c1">7.5.</span></u></a>1 Ejemplo 14: Fusión de dos observables con [Observable.merge]    106</p>
+<p><a href="#refheading104144374082361"><u><span style="color: #0563c1">7.5.</span></u></a>2 Ejemplo 15: Concatenación de dos observables con [Observable.concat]    108</p>
+<p><a href="#refheading104146374082361"><u><span style="color: #0563c1">7.5.</span></u></a>3 Ejemplo 16: Combinación de dos observables utilizando [Observable.zip]    109</p>
+<p><a href="#refheading104148374082361"><u><span style="color: #0563c1">7.5.</span></u></a>4 Ejemplo 17: Combinación de dos observables con [Observable.combineLatest]    111</p>
+<p><a href="#refheading104150374082361"><u><span style="color: #0563c1">7.5.</span></u></a>5 Ejemplo 18: Combinación de dos observables con [Observable.amb]    113</p>
+<p><a href="#refheading6050528728908"><u><span style="color: #0563c1">7.</span></u></a><strong>6 Cadena de procesamiento para un observable    114</strong></p>
+<p><a href="#refheading104152374082361"><u><span style="color: #0563c1">7.6.</span></u></a>1 Ejemplo 19: Transformación de un observable con [Observable.map]    114</p>
+<p><a href="#refheading104154374082361"><u><span style="color: #0563c1">7.6.</span></u></a>2 Ejemplo 20: Filtrar un observable con [Observable.filter]    116</p>
+<p><a href="#refheading104156374082361"><u><span style="color: #0563c1">7.6.</span></u></a>3 Ejemplo 21: Transformación de un observable con [Observable.flapMap]    117</p>
+<p><a href="#refheading104158374082361"><u><span style="color: #0563c1">7.6.</span></u></a>4 Ejemplo 22: Otros métodos de la clase [Observable]    123</p>
+<p><a href="#refheading6050728728908"><u><span style="color: #0563c1">7.</span></u></a><strong>7 Programadores    127</strong></p>
+<p><a href="#refheading104160374082361"><u><span style="color: #0563c1">7.7.</span></u></a>1 Ejemplo 23: El programador [Schedulers.computation]    127</p>
+<p><a href="#refheading104162374082361"><u><span style="color: #0563c1">7.7.</span></u></a>2 Ejemplo 24: El programador [Schedulers.io]    128</p>
+<p><a href="#refheading104164374082361"><u><span style="color: #0563c1">7.7.</span></u></a>3 Ejemplo 25: El programador [Schedulers.newThread]    129</p>
+<p><a href="#refheading104166374082361"><u><span style="color: #0563c1">7.7.</span></u></a>4 Ejemplo 26: Programadores [Schedulers.immediate, Schedulers.trampoline]    130</p>
+<p><a href="#refheading104168374082361"><u><span style="color: #0563c1">7.8</span></u></a> <strong>Conclusión    133</strong></p>
+<p><u><strong>8 RxJava en el entorno Swing    134</strong></u></p>
+<p><a href="#refheading104170374082361"><u><span style="color: #0563c1">8.</span></u></a><strong>1 Introducción    134</strong></p>
+<p><a href="#refheading104172374082361"><u><span style="color: #0563c1">8.2</span></u></a> <strong>Estructura del código    135</strong></p>
+<p><a href="#refheading104174374082361"><u><span style="color: #0563c1">8.3</span></u></a> <strong>Ejecución del proyecto    136</strong></p>
+<p><a href="#refheading850591760159442"><u><span style="color: #0563c1">8.4</span></u></a> <strong>El servicio síncrono    136</strong></p>
+<p><a href="#refheading104176374082361"><u><span style="color: #0563c1">8.5</span></u></a> <strong>El servicio asíncrono    139</strong></p>
+<p><a href="#refheading104178374082361"><u><span style="color: #0563c1">8.6</span></u></a> <strong>La interfaz gráfica de usuario    141</strong></p>
+<p><a href="#refheading104180374082361"><u><span style="color: #0563c1">8.7</span></u></a> <strong>Instanciación de la interfaz gráfica de usuario    143</strong></p>
+<p><a href="#refheading104182374082361"><u><span style="color: #0563c1">8.</span></u></a><strong>8 Ejecución de solicitudes síncronas    144</strong></p>
+<p><a href="#refheading104184374082361"><u><span style="color: #0563c1">8.</span></u></a><strong>9 Ejecución de solicitudes asíncronas    145</strong></p>
+<p><u><strong>9 RxJava en el entorno Android    149</strong></u></p>
+<p><a href="#refheading104186374082361"><u><span style="color: #0563c1">9.</span></u></a><strong>1 Introducción    149</strong></p>
+<p><a href="#refheading104188374082361"><u><span style="color: #0563c1">9.2</span></u></a> <strong>El servicio web / JSON    149</strong></p>
+<p><a href="#refheading844681760159442"><u><span style="color: #0563c1">9.2.</span></u></a>1 El proyecto IntelliJ IDEA    150</p>
+<p><a href="#refheading46172348836407"><u><span style="color: #0563c1">9.2.2</span></u></a> Las dependencias Gradle del proyecto    151</p>
+<p><a href="#refheading2086701855421712"><u><span style="color: #0563c1">9.2.</span></u></a>3 La capa [de negocio]    153</p>
+<p><a href="#refheading2086761855421712"><u><span style="color: #0563c1">9.2.</span></u></a>4 El servicio web / JSON    156</p>
+<p><a href="#refheading46174348836407"><u><span style="color: #0563c1">9.2.</span></u></a>5 Configuración del proyecto Spring    160</p>
+<p><a href="#refheading667051561570101"><u><span style="color: #0563c1">9.2.</span></u></a>6 Ejecución del servidor web    161</p>
+<p><a href="#refheading104190374082361"><u><span style="color: #0563c1">9.3</span></u></a> <strong>El cliente Android    161</strong></p>
+<p><a href="#refheading104192374082361"><u><span style="color: #0563c1">9.3.</span></u></a>1 RxAndroid    161</p>
+<p><a href="#refheading667071561570101"><u><span style="color: #0563c1">9.3.</span></u></a>2 El proyecto IntelliJ IDEA    162</p>
+<p><a href="#refheading104194374082361"><u><span style="color: #0563c1">9.3.</span></u></a>3 Ejecución del proyecto IntelliJ IDEA    164</p>
+<p><a href="#refheading104196374082361"><u><span style="color: #0563c1">9.3.</span></u></a>4 Las dependencias de Gradle del proyecto    166</p>
+<p><a href="#refheading2086601855421712"><u><span style="color: #0563c1">9.3.</span></u></a>5 El manifiesto de la aplicación Android    167</p>
+<p><a href="#refheading47942933855781"><u><span style="color: #0563c1">9.3.</span></u></a>6 La capa [DAO]    168</p>
+<p><a href="#refheading47944933855781"><u><span style="color: #0563c1">9.3.6.</span></u></a>1 La interfaz [IDao] de la capa [DAO]    168</p>
+<p><a href="#refheading47948933855781"><u><span style="color: #0563c1">9.3.6.</span></u></a>2 Implementación de la capa [DAO]    170</p>
+<p><a href="#refheading47952933855781"><u><span style="color: #0563c1">9.3.</span></u></a>7 Vistas de la aplicación    172</p>
+<p><a href="#refheading3315141760159442"><u><span style="color: #0563c1">9.3.7.</span></u></a>1 La clase [MyFragment]    174</p>
+<p><a href="#refheading3322451760159442"><u><span style="color: #0563c1">9.3.7.</span></u></a>2 El fragmento [RequestFragment] de la solicitud    176</p>
+<p><a href="#refheading104198374082361"><u><span style="color: #0563c1">9.3.7.</span></u></a>3 El [ResponseFragment] de la respuesta    177</p>
+<p><a href="#refheading104200374082361"><u><span style="color: #0563c1">9.3.7.</span></u></a>4 La [MainActivity] de Android    178</p>
+<p><a href="#refheading104202374082361"><u><span style="color: #0563c1">9.3.7.</span></u></a>5 El fragmento [RequestFragment]    185</p>
+<p><a href="#refheading104204374082361"><u><span style="color: #0563c1">9.3.7.</span></u></a>6 El fragmento [ResponseFragment]    187</p>
+<p><a href="#refheading104206374082361"><u><span style="color: #0563c1">9.3.</span></u></a>8 Ejemplos de observables    190</p>
+<p><a href="#refheading104208374082361"><u><span style="color: #0563c1">9.3.8.</span></u></a>1 Ejemplo-01    190</p>
+<p><a href="#refheading104210374082361"><u><span style="color: #0563c1">9.3.8.</span></u></a>2 Ejemplo-02    193</p>
+<p><a href="#refheading104212374082361"><u><span style="color: #0563c1">9.3.8.</span></u></a>3 Ejemplo-03    195</p>
+<p><a href="#refheading104214374082361"><u><span style="color: #0563c1">9.3.8.</span></u></a>4 Ejemplo-04    197</p>
+<p><a href="#refheading104216374082361"><u><span style="color: #0563c1">9.3.8.</span></u></a>5 Ejemplo-05    198</p>
+<p><a href="#refheading104218374082361"><u><span style="color: #0563c1">9.3.8.</span></u></a>6 Continuar    202</p>
+<p><a href="#refheading104220374082361"><u><span style="color: #0563c1">9.3.</span></u></a>9 Conclusión    202</p>
+<p><u><strong>10. Anexos    203</strong></u></p>
+<p><a href="#refheading104224374082361"><u><span style="color: #0563c1">10.</span></u></a><strong>1 Instalación de un JDK    203</strong></p>
+<p><a href="#refheading50088265479848"><u><span style="color: #0563c1">10.</span></u></a><strong>2 Instalación del Administrador del SDK de Android    203</strong></p>
+<p><a href="#refheading138135495672820"><u><span style="color: #0563c1">10.</span></u></a><strong>3 Instalación del gestor del emulador Genymotion    204</strong></p>
+<p><a href="#refheading138132495672820"><u><span style="color: #0563c1">10.</span></u></a><strong>4 Instalación del IDE IntelliJ IDEA Community Edition    205</strong></p>
+<p><a href="#refheading138137495672820"><u><span style="color: #0563c1">10.</span></u></a><strong>5 Uso de los ejemplos    210</strong></p>
+<p><a href="#refheading191922103626402"><u><span style="color: #0563c1">10.</span></u></a><strong>6 Trabajar con JSON en Java    211</strong></p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Este tutorial escrito por <strong>Serge Tahé</strong> se pone a disposición del público bajo los términos de la
+<em>Creative Commons Reconocimiento – No comercial –
+Compartir igual 3.0 Unported</em>.
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
