@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://stahe.github.io/es-rxjava-mai-2016/las-interfaces-funcionales-de-la-biblioteca-rxjava.html">
       
       
-        <link rel="prev" href="el-tipo-streamt-en-java-8.html">
+        <link rel="prev" href="el-tipo-streamt-de-java-8.html">
       
       
         <link rel="next" href="la-biblioteca-rxjava.html">
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="un-ejemplo-introductorio.html" class="md-nav__link">
+      <a href="un-ejemplo-de-introduccion.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Un ejemplo introductorio
+    2. Un ejemplo de introducción
   
 
     
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="firmas-de-clases-y-metodos-genericos.html" class="md-nav__link">
+      <a href="las-firmas-de-las-clases-y-metodos-genericos.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Firmas de clases y métodos genéricos
+    3. Las firmas de las clases y métodos genéricos
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="expresiones-lambda-de-java-8.html" class="md-nav__link">
+      <a href="las-funciones-lambda-de-java-8.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Expresiones lambda de Java 8
+    4. Las funciones lambda de Java 8
   
 
     
@@ -411,14 +413,14 @@
   
   
     <li class="md-nav__item">
-      <a href="el-tipo-streamt-en-java-8.html" class="md-nav__link">
+      <a href="el-tipo-streamt-de-java-8.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. El tipo Stream<T> en Java 8
+    5. El tipo Stream<T> de Java 8
   
 
     
@@ -498,10 +500,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#61-ejemplo-01-la-interfaz-funcional-action" class="md-nav__link">
+  <a href="#61-ejemplo-01-la-interfaz-funcional-action0" class="md-nav__link">
     <span class="md-ellipsis">
       
-        6.1. Ejemplo-01: La interfaz funcional [Action]
+        6.1. Ejemplo-01: la interfaz funcional [Action0]
       
     </span>
   </a>
@@ -663,32 +665,32 @@
 
 
 
-<p><a id="refheading2073051760159442"></a></p>
+<p><span id="refheading2073051760159442" name="refheading2073051760159442" class="odt-bookmark-anchor"></span></p>
 <h1 id="6-las-interfaces-funcionales-de-la-biblioteca-rxjava">6. <span style="color: #365f91">Las interfaces funcionales de la biblioteca RxJava</span></h1>
-<p>La clase <em>Observable</em> constituye la base de la biblioteca asíncrona RxJava. Comparte muchas similitudes con la clase <em>Stream</em> que acabamos de ver. Al igual que Stream, ofrece un gran número de métodos: varias docenas. Y al igual que Stream, estos métodos aceptan instancias de interfaces funcionales como parámetros. Comenzaremos presentando las más comunes: [Action] y [Function].</p>
-<p><a id="refheading174751349222571"></a></p>
-<h2 id="61-ejemplo-01-la-interfaz-funcional-action">6.1. <span style="color: #4f81bd"><strong>Ejemplo-01: La interfaz funcional [Action]</strong></span></h2>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000FE0000015A1072417F.png" width="178" height="242" style="display:inline-block; margin:4px;width:4.701cm;height:6.405cm;" class="odt-zoomable" data-zoom-src="images/10000000000000FE0000015A1072417F.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+<p>La clase <em>Observable</em> constituye la base de la biblioteca asíncrona RxJava. Presenta muchas similitudes con la clase <em>Stream</em> que acabamos de presentar. Al igual que esta, cuenta con un gran número de métodos, varias decenas. Y, al igual que esta, dichos métodos admiten como parámetros instancias de interfaces funcionales. Comenzaremos por presentar las más comunes de ellas: [Actioni] y [Funci].</p>
+<p><span id="refheading174751349222571" name="refheading174751349222571" class="odt-bookmark-anchor"></span></p>
+<h2 id="61-ejemplo-01-la-interfaz-funcional-action0">6.1. <span style="color: #4f81bd">Ejemplo-01: la interfaz funcional [Action0]</span></h2>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000FE0000015A1072417F.png" width="178" height="242" style="display:inline-block; margin:4px;width:4.701cm;height:6.41cm;" class="odt-zoomable" data-zoom-src="images/10000000000000FE0000015A1072417F.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
 
 <p>La interfaz [Action0] es la siguiente:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000019E00000178262C7807.png" width="248" height="226" style="display:inline-block; margin:4px;width:6.57cm;height:5.967cm;" class="odt-zoomable" data-zoom-src="images/100000000000019E00000178262C7807.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000015C00000187CE435B62.png" width="209" height="234" style="display:inline-block; margin:4px;width:5.519cm;height:6.202cm;" class="odt-zoomable" data-zoom-src="images/100000000000015C00000187CE435B62.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000019E00000178262C7807.png" width="248" height="226" style="display:inline-block; margin:4px;width:6.57cm;height:5.971cm;" class="odt-zoomable" data-zoom-src="images/100000000000019E00000178262C7807.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000015C00000187CE435B62.png" width="209" height="235" style="display:inline-block; margin:4px;width:5.519cm;height:6.211cm;" class="odt-zoomable" data-zoom-src="images/100000000000015C00000187CE435B62.png" /></td></tr></table>
 
 <ul>
-  <li>La interfaz [Action0] tiene un único método, <b>`call`</b>, con la firma [2]: `<b>void call()</b>`. Deriva de la interfaz [Action] [1, 3]. La interfaz [Action] no tiene métodos. Este tipo de interfaz se denomina interfaz marcadora [4]. Se utilizan principalmente para escribir: <i>if(c </i><i><b>instanceOf</b></i><i>(Action)) {...}</i>. La propia interfaz [Action] deriva de la interfaz marcadora [Function] [4-6];
+  <li>La interfaz [Action0] tiene un único método, <b>«call», </b>con la firma [2]: <b>void call()</b>. Deriva de las interfaces [Action] y [1, 3]. La interfaz [Action] no tiene métodos. A este tipo de interfaces se las denomina interfaces marcadoras [4]. Sirven principalmente para escribir: <i>if(c </i><i><b>instanceOf</b></i><i>(Action)) {...}</i>. La interfaz [Action] deriva a su vez de la interfaz marcadora [Function] [4-6];
   </li>
 </ul>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000015B0000016CB46D4FBD.png" width="208" height="218" style="display:inline-block; margin:4px;width:5.51cm;height:5.78cm;" class="odt-zoomable" data-zoom-src="images/100000000000015B0000016CB46D4FBD.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000015B0000016CB46D4FBD.png" width="208" height="218" style="display:inline-block; margin:4px;width:5.51cm;height:5.78cm;" class="odt-zoomable" data-zoom-src="images/100000000000015B0000016CB46D4FBD.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
 
 <p>Ilustraremos la interfaz [Action0] con el siguiente código (<strong>Ejemplo01</strong>): </p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> dvp.rxjava.lamdbas;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> rx.functions.Action0;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Exemple01 {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">static</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> main(String[] </span><span style="color:#6a3e3e">args</span><span style="color:#000000">) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Action0</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Acción0</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Action0 </span><span style="color:#6a3e3e">a01</span><span style="color:#000000"> = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Action0() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#646464">@Override</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> call() {</span></span></span>
@@ -696,7 +698,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">      }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    };</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Action0 </span><span style="color:#6a3e3e">a02</span><span style="color:#000000"> = () -&gt; System.</span><span style="font-weight:bold;font-style:italic;color:#0000c0">out</span><span style="color:#000000">.println(</span><span style="color:#2a00ff">&quot;lambda ao2.call&quot;</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// displays</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// visualizaciones</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6a3e3e">a01</span><span style="color:#000000">.call();</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6a3e3e">a02</span><span style="color:#000000">.call();</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
@@ -704,9 +706,9 @@
 </code></pre></div>
 
 <ul>
-  <li>líneas 8–13: implementación de la interfaz [Action0] utilizando una clase anónima;
+  <li>líneas 8-13: implementación de la interfaz [Action0] con una clase anónima;
   </li>
-  <li>líneas 8–13: implementación de la interfaz [Action0] utilizando una lambda;
+  <li>líneas 8-13: implementación de la interfaz [Action0] con un lambda;
   </li>
 </ul>
 
@@ -715,22 +717,22 @@
 <span class="normal"><a href="#__codelineno-0-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a>anonymous a01.call
 <a id="__codelineno-0-2" name="__codelineno-0-2"></a>lambda ao2.call
 </code></pre></div></td></tr></table></div>
-<p><a id="refheading174701349222571"></a></p>
-<h2 id="62-ejemplo-02-03-la-interfaz-funcional-actioni">6.2. <span style="color: #4f81bd"><strong>Ejemplo-02, 03: la interfaz funcional [Actioni]</strong></span></h2>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000FE0000015A206EE307.png" width="178" height="242" style="display:inline-block; margin:4px;width:4.701cm;height:6.405cm;" class="odt-zoomable" data-zoom-src="images/10000000000000FE0000015A206EE307.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+<p><span id="refheading174701349222571" name="refheading174701349222571" class="odt-bookmark-anchor"></span></p>
+<h2 id="62-ejemplo-02-03-la-interfaz-funcional-actioni">6.2. <span style="color: #4f81bd">Ejemplo-02, 03: la interfaz funcional [Actioni]</span></h2>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000FE0000015A206EE307.png" width="178" height="242" style="display:inline-block; margin:4px;width:4.701cm;height:6.41cm;" class="odt-zoomable" data-zoom-src="images/10000000000000FE0000015A206EE307.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
 
 <p>La interfaz [Action1] es la siguiente:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000187000000F45229427B.png" width="235" height="146" style="display:inline-block; margin:4px;width:6.211cm;height:3.875cm;" class="odt-zoomable" data-zoom-src="images/1000000000000187000000F45229427B.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000187000000F45229427B.png" width="235" height="146" style="display:inline-block; margin:4px;width:6.211cm;height:3.87cm;" class="odt-zoomable" data-zoom-src="images/1000000000000187000000F45229427B.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
 
 <p>Lo ilustraremos con el siguiente código (<strong>Ejemplo 02</strong>):</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> dvp.rxjava.lamdbas;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> rx.functions.Action1;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Exemple02 {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">static</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> main(String[] </span><span style="color:#6a3e3e">args</span><span style="color:#000000">) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Action1</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Acción1</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Action1&lt;Integer&gt; </span><span style="color:#6a3e3e">a10</span><span style="color:#000000"> = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Action1&lt;Integer&gt;() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#646464">@Override</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> call(Integer </span><span style="color:#6a3e3e">integer</span><span style="color:#000000">) {</span></span></span>
@@ -738,28 +740,28 @@
 <span class="odt-code-line"><span class="odt-code-line-content">      }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    };</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Action1&lt;Double&gt; </span><span style="color:#6a3e3e">a11</span><span style="color:#000000"> = (</span><span style="color:#6a3e3e">d</span><span style="color:#000000"> -&gt; System.</span><span style="font-weight:bold;font-style:italic;color:#0000c0">out</span><span style="color:#000000">.printf(</span><span style="color:#2a00ff">&quot;lambda a11.call (%s)%n&quot;</span><span style="color:#000000">, </span><span style="color:#6a3e3e">d</span><span style="color:#000000">));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// executions</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// ejecuciones</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6a3e3e">a10</span><span style="color:#000000">.call(20);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6a3e3e">a11</span><span style="color:#000000">.call(17.4);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>lo que da el siguiente resultado:</p>
+<p>que da el siguiente resultado:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
 <span class="normal"><a href="#__codelineno-1-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a>anonymous a10.call (20)
 <a id="__codelineno-1-2" name="__codelineno-1-2"></a>lambda a11.call (17.4)
 </code></pre></div></td></tr></table></div>
-<p>En general, [Actioni] (0 &lt;= i &lt;= 9) es una interfaz funcional con un único método de la siguiente firma: <strong>void call(T1 t1, T2 t2, ..., Ti ti)</strong>. A continuación se muestra un ejemplo para [Action2] (<strong>Ejemplo03</strong>):</p>
+<p>En general, [Actioni] (0&lt;=i&lt;=9) es una interfaz funcional que tiene un único método de firma: <strong>void call(T1 t1, T2 t2, ..., Ti ti)</strong>. A continuación se muestra un ejemplo para [Action2] (<strong>Ejemplo03</strong>):</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> dvp.rxjava.lamdbas;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> rx.functions.Action2;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Exemple03 {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">static</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> main(String[] </span><span style="color:#6a3e3e">args</span><span style="color:#000000">) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Action2</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Acción2</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Action2&lt;Integer, Double&gt; </span><span style="color:#6a3e3e">a20</span><span style="color:#000000"> = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Action2&lt;Integer, Double&gt;() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#646464">@Override</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> call(Integer </span><span style="color:#6a3e3e">integer</span><span style="color:#000000">, Double </span><span style="color:#6a3e3e">aDouble</span><span style="color:#000000">) {</span></span></span>
@@ -767,23 +769,23 @@
 <span class="odt-code-line"><span class="odt-code-line-content">      }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    };</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Action2&lt;Integer, Double&gt; </span><span style="color:#6a3e3e">a21</span><span style="color:#000000"> = (</span><span style="color:#6a3e3e">i</span><span style="color:#000000">, </span><span style="color:#6a3e3e">d</span><span style="color:#000000">) -&gt; System.</span><span style="font-weight:bold;font-style:italic;color:#0000c0">out</span><span style="color:#000000">.printf(</span><span style="color:#2a00ff">&quot;lambda a21.call(%s,%s)%n&quot;</span><span style="color:#000000">, </span><span style="color:#6a3e3e">i</span><span style="color:#000000">, </span><span style="color:#6a3e3e">d</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// executions</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// ejecuciones</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6a3e3e">a20</span><span style="color:#000000">.call(10,11.3);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6a3e3e">a21</span><span style="color:#000000">.call(5,5.6);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>El resultado es el siguiente:</p>
+<p>El resultado obtenido es el siguiente:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>anonymous a20.call(10,11.3)
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>lambda a21.call(5,5.6)
 </code></pre></div>
-<p><a id="refheading104126374082361"></a></p>
-<h2 id="63-ejemplo-04-05-la-interfaz-funcional-funci">6.3. <span style="color: #4f81bd"><strong>Ejemplo-04, 05: la interfaz funcional [Funci]</strong></span></h2>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000B0000000AA1102BA48.png" width="123" height="119" style="display:inline-block; margin:4px;width:3.26cm;height:3.149cm;" class="odt-zoomable" data-zoom-src="images/10000000000000B0000000AA1102BA48.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+<p><span id="refheading104126374082361" name="refheading104126374082361" class="odt-bookmark-anchor"></span></p>
+<h2 id="63-ejemplo-04-05-la-interfaz-funcional-funci">6.3. <span style="color: #4f81bd">Ejemplo-04, 05: la interfaz funcional [Funci]</span></h2>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000B0000000AA1102BA48.png" width="123" height="119" style="display:inline-block; margin:4px;width:3.26cm;height:3.15cm;" class="odt-zoomable" data-zoom-src="images/10000000000000B0000000AA1102BA48.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
 
 <p>La interfaz [Func0] es la siguiente:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001AA000000DE7A673980.png" width="235" height="122" style="display:inline-block; margin:4px;width:6.211cm;height:3.237cm;" class="odt-zoomable" data-zoom-src="images/10000000000001AA000000DE7A673980.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001AA000000DE7A673980.png" width="235" height="122" style="display:inline-block; margin:4px;width:6.211cm;height:3.23cm;" class="odt-zoomable" data-zoom-src="images/10000000000001AA000000DE7A673980.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
 
 <p>En este caso, el método [call] de la interfaz devuelve un resultado de tipo R.</p>
 <p>Ilustraremos la interfaz con el siguiente código:</p>
@@ -791,10 +793,10 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> dvp.rxjava.lamdbas;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> rx.functions.Func0;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Exemple04 {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">static</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> main(String[] </span><span style="color:#6a3e3e">args</span><span style="color:#000000">) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Function0</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Función0</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Func0&lt;String&gt; </span><span style="color:#6a3e3e">f00</span><span style="color:#000000"> = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Func0&lt;String&gt;() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#646464">@Override</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String call() {</span></span></span>
@@ -802,24 +804,24 @@
 <span class="odt-code-line"><span class="odt-code-line-content">      }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    };</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Func0&lt;String&gt; </span><span style="color:#6a3e3e">f01</span><span style="color:#000000"> = () -&gt; </span><span style="color:#2a00ff">&quot;lambda f01.call&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// executions</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// ejecuciones</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.</span><span style="font-weight:bold;font-style:italic;color:#0000c0">out</span><span style="color:#000000">.println(</span><span style="color:#6a3e3e">f00</span><span style="color:#000000">.call());</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.</span><span style="font-weight:bold;font-style:italic;color:#0000c0">out</span><span style="color:#000000">.println(</span><span style="color:#6a3e3e">f01</span><span style="color:#000000">.call());</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p><span style="color: #000000">lo que produce los siguientes resultados:</span></p>
+<p><span style="color: #000000">que da los siguientes resultados:</span></p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1">1</a></span>
 <span class="normal"><a href="#__codelineno-3-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1"></a>anonymous a20.call(10,11.3)
 <a id="__codelineno-3-2" name="__codelineno-3-2"></a>lambda a21.call(5,5.6)
 </code></pre></div></td></tr></table></div>
-<p><span style="color: #000000">En general, [Funci] (0&lt;=i&lt;=9) es una interfaz funcional con una única firma de método: </span><strong><span style="color: #000000">R call(T1 t1, T2 t2, ..., Ti ti)</span></strong><span style="color: #000000">. A continuación se muestra un ejemplo para [Func2] (</span><strong><span style="color: #000000">Ejemplo05</span></strong><span style="color: #000000">): </span></p>
+<p><span style="color: #000000">En general, [Funci] (0&lt;=i&lt;=9) es una interfaz funcional que tiene un único método de firma: </span><strong><span style="color: #000000">R call(T1 t1, T2 t2, ..., Ti ti)</span></strong><span style="color: #000000">. A continuación se muestra un ejemplo para [Func2] (</span><strong><span style="color: #000000">Ejemplo05</span></strong><span style="color: #000000">): </span></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> dvp.rxjava.lamdbas;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> rx.functions.Func2;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Exemple05 {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">static</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> main(String[] </span><span style="color:#6a3e3e">args</span><span style="color:#000000">) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Func2</span></span></span>
@@ -830,14 +832,14 @@
 <span class="odt-code-line"><span class="odt-code-line-content">      }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    };</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Func2&lt;Integer, Double, String&gt; </span><span style="color:#6a3e3e">f21</span><span style="color:#000000"> = (</span><span style="color:#6a3e3e">i</span><span style="color:#000000">,</span><span style="color:#6a3e3e">d</span><span style="color:#000000">) -&gt; String.</span><span style="font-style:italic;color:#000000">format</span><span style="color:#000000">(</span><span style="color:#2a00ff">&quot;anonymous f21.call(%s,%s)&quot;</span><span style="color:#000000">, </span><span style="color:#6a3e3e">i</span><span style="color:#000000">, </span><span style="color:#6a3e3e">d</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// displays</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// visualizaciones</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.</span><span style="font-weight:bold;font-style:italic;color:#0000c0">out</span><span style="color:#000000">.println(</span><span style="color:#6a3e3e">f20</span><span style="color:#000000">.call(10,10.2));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.</span><span style="font-weight:bold;font-style:italic;color:#0000c0">out</span><span style="color:#000000">.println(</span><span style="color:#6a3e3e">f21</span><span style="color:#000000">.call(100, 100.3));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p><span style="color: #000000">lo que da los siguientes resultados:</span></p>
+<p><span style="color: #000000">que da los siguientes resultados:</span></p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1">1</a></span>
 <span class="normal"><a href="#__codelineno-4-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1"></a>anonymous f20.call(10,10.2)
 <a id="__codelineno-4-2" name="__codelineno-4-2"></a>anonymous f21.call(100,100.3)
